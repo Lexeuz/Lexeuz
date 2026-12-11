@@ -9,9 +9,7 @@ Based in Valencia, Spain · working toward **Identity & Access Management (IAM)*
 - Master's student in Software Systems Engineering and Technology (MUITSS) at Universitat Politècnica de València.
 
 ### 🎯 Certification path
-- [ ] SC-900 – Security, Compliance & Identity Fundamentals
-- [ ] MD-102 – Endpoint Administrator
-- [ ] SC-300 – Identity & Access Administrator
+- [ ] SC-300 – Identity & Access Administrator (exam planned for 12 March 2027)
 
 Already completed: Google Cybersecurity Professional Certificate · IBM Cybersecurity Analyst · Google IT Automation with Python
 
